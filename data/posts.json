@@ -11759,5 +11759,114 @@
   "ts": 1796909164.8186617,
   "image": "/img/population-of-brooklyn-ny-size-age-and-housing-overview.jpg",
   "img_v": 2
+ },
+ {
+  "v": 6,
+  "kind": "guide",
+  "key": "guide:compare:Naperville, IL|Evanston, IL",
+  "slug": "naperville-vs-evanston-which-city-fits-your-lifestyle",
+  "city": "Naperville, IL",
+  "title": "Naperville vs Evanston: Which City Fits Your Lifestyle?",
+  "summary": "Compare Naperville and Evanston on size, income, rent, home values, affordability, and who each city suits best.",
+  "intro": "Naperville and Evanston are two of Illinois' most talked‑about suburbs, each offering a distinct mix of size, income levels, housing costs and community vibe. Naperville is larger and wealthier, while Evanston sits closer to Chicago and leans more toward renters. Understanding these differences helps you decide which city matches your budget and lifestyle.",
+  "bullets": [
+   "Naperville is almost twice as populous as Evanston.",
+   "Median household income is $58,671 higher in Naperville.",
+   "Rent is slightly higher in Naperville but costs less of income.",
+   "Home ownership is more common in Naperville (75%).",
+   "Naperville suits families; Evanston appeals to renters and students."
+  ],
+  "sections": [
+   {
+    "heading": "Population size and geographic setting",
+    "text": "Naperville’s estimated population of 150,692 makes it the fourth‑most populous city in Illinois and about 97% larger than Evanston’s 76,340 residents. Located 28 miles west of Chicago on the DuPage River, Naperville spreads across DuPage and Will counties, offering a suburban feel with extensive parks like Centennial Beach. Evanston, with 78,110 people in the 2020 census, sits 12 miles north of the Loop on Lake Michigan. Its compact 7.80 square‑mile footprint creates a denser, more walkable environment that borders other North Shore communities."
+   },
+   {
+    "heading": "Income and purchasing power",
+    "text": "The median household income in Naperville is $155,105, which is $58,671 (about 61%) higher than Evanston’s $96,434. Higher earnings in Naperville translate into greater discretionary spending power and support for higher‑priced goods and services. Evanston’s income level still exceeds many regional averages, but it reflects a more mixed economic base, partly due to the presence of Northwestern University and a larger renter population."
+   },
+   {
+    "heading": "Rent costs and affordability ratios",
+    "text": "Median gross rent in Naperville sits at $1,885 per month, roughly $123 (about 7 percent) higher than the $1,762 average in Evan so‑on. At first glance the higher dollar figure might suggest a costlier market, but a deeper look at income‑to‑rent ratios tells a different story. Naperville’s median household income is $155,105—about $58,671 (61 percent) above Evanston’s $96,434—so the typical renter in Naperville spends only about 15 percent of earnings on housing. In Evanston, where the median income is considerably lower, rent consumes roughly 22 percent of household earnings. This disparity means that, despite the nominally higher rent, Naperville is more affordable for renters when measured against what they earn.\n\nThe affordability gap is reinforced by the cities’ ownership patterns. About 75 percent of Naperville’s occupied housing units are owner‑occupied, compared with just 56 percent in Evanston, indicating a larger pool of rental units and potentially more competitive pricing. Moreover, the higher median home value in Naperville ($540,200 versus $481,200 in Evanston) reflects a stronger overall wealth base, which helps keep rent‑to‑income ratios lower. For renters prioritizing a smaller share of their paycheck going toward housing, Naperville’s higher incomes and lower rent‑burden make it the marginally more budget‑friendly choice, even though the absolute rent amount is slightly higher."
+   },
+   {
+    "heading": "Home values and ownership rates",
+    "text": "Owner‑occupied homes in Naperville command a median price of $540,200, roughly $59,000 (about 12 %) higher than the $481,200 median in Evanston. This price gap reflects not only the larger lot sizes and newer suburban developments typical of Naperville, but also the city’s higher median household income—$155,105 versus Evanston’s $96,434, a difference of $58,671 (about 61 %). As a result, the cost of renting in Naperville is relatively modest compared with earnings: the median gross rent of $1,885 per month represents about 15 % of the median income, whereas Evanston’s median rent of $1,762 consumes roughly 22 % of its median household income. \n\nThe ownership culture in Naperville is pronounced: about 75 % of occupied housing units are owner‑occupied, underscoring a stable, family‑oriented market where long‑term investment is common. In contrast, only 56 % of Evanston’s occupied units are owned, a pattern driven by the city’s dense apartment stock and student housing linked to Northwestern University. This higher rental share can appeal to younger professionals or those seeking flexibility, but it also means a more transient population and potentially higher turnover rates for landlords. \n\nFor prospective buyers, Naperville offers a higher‑value, higher‑income environment with a strong home‑ownership ethos, while Evanston provides more affordable entry points for renters and a vibrant, university‑infused rental market. Your choice will hinge on whether you prioritize investment stability and larger homes or the convenience and dynamism of a denser, lease‑focused community."
+   },
+   {
+    "heading": "What each city is known for",
+    "text": "Naperville is celebrated for its historic downtown, the Moser Tower and Millennium Carillon, and a network of parks and forest preserves that include Centennial Beach. The city’s two public school districts, 203 and 204, and major employer Edward Hospital (about 4,500 employees) reinforce its family‑oriented reputation. Evanston is best known for Northwestern University, its lakeside location, and its role as the southernmost North Shore suburb. The city’s cultural institutions and proximity to Chicago’s Loop attract professionals, academics and artists."
+   },
+   {
+    "heading": "Who each city suits best",
+    "text": "Naperville’s larger size, higher median income, higher home‑ownership rate and extensive family‑friendly amenities make it a strong choice for couples and families seeking space, good schools and a suburban lifestyle. Evanston’s lower rent‑to‑income ratio, higher renter share, university presence and walkable lakefront appeal to students, young professionals and those who prefer a denser, more urban feel while staying close to Chicago."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Naperville or Evanston cheaper to live in?",
+    "a": "Rent is $123 higher in Naperville, but it represents only 15% of median income versus 22% in Evanston. Home values are $59,000 higher in Naperville. Overall, Naperville is slightly more affordable relative to earnings."
+   },
+   {
+    "q": "Which has higher incomes, Naperville or Evanston?",
+    "a": "Naperville’s median household income is $155,105, which is $58,671 (about 61%) higher than Evanston’s $96,434."
+   },
+   {
+    "q": "Is rent higher in Naperville or Evanston?",
+    "a": "Median gross rent is $1,885 in Naperville and $1,762 in Evanston, making Naperville’s rent $123 (about 7%) higher."
+   },
+   {
+    "q": "Which is better for families, Naperville or Evanston?",
+    "a": "Naperville’s larger homes, higher ownership rate (75%), extensive parks and two public school districts make it more family‑oriented than Evanston."
+   },
+   {
+    "q": "Is Naperville or Evanston bigger?",
+    "a": "Naperville’s population of 150,692 is about 97% larger than Evanston’s 76,340, making Naperville the bigger city."
+   }
+  ],
+  "conclusion": "Naperville offers higher incomes, more home ownership and a spacious suburban setting, ideal for families. Evanston provides a tighter, lake‑front community with a strong university influence and slightly lower rent costs, suiting renters and young professionals. Weigh these factors against your budget and lifestyle to choose the right fit.",
+  "paragraphs": [
+   "Naperville and Evanston are two of Illinois' most talked‑about suburbs, each offering a distinct mix of size, income levels, housing costs and community vibe. Naperville is larger and wealthier, while Evanston sits closer to Chicago and leans more toward renters. Understanding these differences helps you decide which city matches your budget and lifestyle.",
+   "Naperville’s estimated population of 150,692 makes it the fourth‑most populous city in Illinois and about 97% larger than Evanston’s 76,340 residents. Located 28 miles west of Chicago on the DuPage River, Naperville spreads across DuPage and Will counties, offering a suburban feel with extensive parks like Centennial Beach. Evanston, with 78,110 people in the 2020 census, sits 12 miles north of the Loop on Lake Michigan. Its compact 7.80 square‑mile footprint creates a denser, more walkable environment that borders other North Shore communities.",
+   "The median household income in Naperville is $155,105, which is $58,671 (about 61%) higher than Evanston’s $96,434. Higher earnings in Naperville translate into greater discretionary spending power and support for higher‑priced goods and services. Evanston’s income level still exceeds many regional averages, but it reflects a more mixed economic base, partly due to the presence of Northwestern University and a larger renter population.",
+   "Median gross rent in Naperville sits at $1,885 per month, roughly $123 (about 7 percent) higher than the $1,762 average in Evan so‑on. At first glance the higher dollar figure might suggest a costlier market, but a deeper look at income‑to‑rent ratios tells a different story. Naperville’s median household income is $155,105—about $58,671 (61 percent) above Evanston’s $96,434—so the typical renter in Naperville spends only about 15 percent of earnings on housing. In Evanston, where the median income is considerably lower, rent consumes roughly 22 percent of household earnings. This disparity means that, despite the nominally higher rent, Naperville is more affordable for renters when measured against what they earn.\n\nThe affordability gap is reinforced by the cities’ ownership patterns. About 75 percent of Naperville’s occupied housing units are owner‑occupied, compared with just 56 percent in Evanston, indicating a larger pool of rental units and potentially more competitive pricing. Moreover, the higher median home value in Naperville ($540,200 versus $481,200 in Evanston) reflects a stronger overall wealth base, which helps keep rent‑to‑income ratios lower. For renters prioritizing a smaller share of their paycheck going toward housing, Naperville’s higher incomes and lower rent‑burden make it the marginally more budget‑friendly choice, even though the absolute rent amount is slightly higher.",
+   "Owner‑occupied homes in Naperville command a median price of $540,200, roughly $59,000 (about 12 %) higher than the $481,200 median in Evanston. This price gap reflects not only the larger lot sizes and newer suburban developments typical of Naperville, but also the city’s higher median household income—$155,105 versus Evanston’s $96,434, a difference of $58,671 (about 61 %). As a result, the cost of renting in Naperville is relatively modest compared with earnings: the median gross rent of $1,885 per month represents about 15 % of the median income, whereas Evanston’s median rent of $1,762 consumes roughly 22 % of its median household income. \n\nThe ownership culture in Naperville is pronounced: about 75 % of occupied housing units are owner‑occupied, underscoring a stable, family‑oriented market where long‑term investment is common. In contrast, only 56 % of Evanston’s occupied units are owned, a pattern driven by the city’s dense apartment stock and student housing linked to Northwestern University. This higher rental share can appeal to younger professionals or those seeking flexibility, but it also means a more transient population and potentially higher turnover rates for landlords. \n\nFor prospective buyers, Naperville offers a higher‑value, higher‑income environment with a strong home‑ownership ethos, while Evanston provides more affordable entry points for renters and a vibrant, university‑infused rental market. Your choice will hinge on whether you prioritize investment stability and larger homes or the convenience and dynamism of a denser, lease‑focused community.",
+   "Naperville is celebrated for its historic downtown, the Moser Tower and Millennium Carillon, and a network of parks and forest preserves that include Centennial Beach. The city’s two public school districts, 203 and 204, and major employer Edward Hospital (about 4,500 employees) reinforce its family‑oriented reputation. Evanston is best known for Northwestern University, its lakeside location, and its role as the southernmost North Shore suburb. The city’s cultural institutions and proximity to Chicago’s Loop attract professionals, academics and artists.",
+   "Naperville’s larger size, higher median income, higher home‑ownership rate and extensive family‑friendly amenities make it a strong choice for couples and families seeking space, good schools and a suburban lifestyle. Evanston’s lower rent‑to‑income ratio, higher renter share, university presence and walkable lakefront appeal to students, young professionals and those who prefer a denser, more urban feel while staying close to Chicago.",
+   "Rent is $123 higher in Naperville, but it represents only 15% of median income versus 22% in Evanston. Home values are $59,000 higher in Naperville. Overall, Naperville is slightly more affordable relative to earnings.",
+   "Naperville’s median household income is $155,105, which is $58,671 (about 61%) higher than Evanston’s $96,434.",
+   "Median gross rent is $1,885 in Naperville and $1,762 in Evanston, making Naperville’s rent $123 (about 7%) higher.",
+   "Naperville’s larger homes, higher ownership rate (75%), extensive parks and two public school districts make it more family‑oriented than Evanston.",
+   "Naperville’s population of 150,692 is about 97% larger than Evanston’s 76,340, making Naperville the bigger city.",
+   "Naperville offers higher incomes, more home ownership and a spacious suburban setting, ideal for families. Evanston provides a tighter, lake‑front community with a strong university influence and slightly lower rent costs, suiting renters and young professionals. Weigh these factors against your budget and lifestyle to choose the right fit."
+  ],
+  "sources": [
+   {
+    "title": "U.S. Census Bureau ACS 2020-2024",
+    "url": "https://www.census.gov/programs-surveys/acs"
+   },
+   {
+    "title": "Wikipedia: Naperville, Illinois",
+    "url": "https://en.wikipedia.org/wiki/Naperville%2C_Illinois"
+   },
+   {
+    "title": "Wikivoyage: Naperville",
+    "url": "https://en.wikivoyage.org/wiki/Naperville"
+   },
+   {
+    "title": "Wikipedia: Evanston, Illinois",
+    "url": "https://en.wikipedia.org/wiki/Evanston%2C_Illinois"
+   },
+   {
+    "title": "Wikivoyage: Evanston",
+    "url": "https://en.wikivoyage.org/wiki/Evanston"
+   }
+  ],
+  "researched": true,
+  "date": "Dec 11, 2026",
+  "iso": "2026-12-11",
+  "ts": 1796979605.3511946,
+  "image": "/img/naperville-vs-evanston-which-city-fits-your-lifestyle.jpg",
+  "img_v": 2
  }
 ]
