@@ -12358,5 +12358,118 @@
   "ts": 1797295631.3262608,
   "image": "/img/population-of-houston-size-age-and-housing-overview.jpg",
   "img_v": 2
+ },
+ {
+  "v": 6,
+  "kind": "guide",
+  "key": "guide:compare:Evanston, IL|Chicago",
+  "slug": "evanston-vs-chicago-size-cost-and-lifestyle-comparison",
+  "city": "Evanston, IL",
+  "title": "Evanston vs Chicago: Size, Cost, and Lifestyle Comparison",
+  "summary": "Compare Evanston and Chicago on population, income, rent, home values, affordability, and who each city suits best.",
+  "intro": "Evanston and Chicago sit side‑by‑side on Lake Michigan, but they differ dramatically in size, income levels, housing costs, and overall vibe. This guide breaks down the key numbers and characteristics so you can decide which community fits your life and budget.",
+  "bullets": [
+   "Evanston is small with higher median income.",
+   "Chicago offers lower rent but higher overall cost of living.",
+   "Home values are steepest in Evanston.",
+   "Both cities have about 22% of income spent on rent."
+  ],
+  "sections": [
+   {
+    "heading": "Population and Physical Size",
+    "text": "Evanston’s 2020‑2024 ACS estimate puts its population at 76,340. By contrast, Chicago’s estimate is 2,711,226, making the metropolis roughly 2,634,886 people larger – about 3,452% more residents. Evanston covers just 7.80 square miles, while Chicago spreads across more than 200 square miles, offering a far broader urban landscape. The difference in scale influences everything from traffic patterns to the feel of neighborhoods.\n\nIf you prefer a tight‑knit community where you can recognize many faces, Evanston’s modest size is appealing. Those who thrive on the energy of a major city will find Chicago’s sheer population and geographic breadth more stimulating."
+   },
+   {
+    "heading": "Median Household Income",
+    "text": "Evanston’s median household income stands at $96,434, which is $18,532, or about 24%, higher than Chicago’s median of $77,902. Higher earnings in Evanston reflect a concentration of professional jobs and the presence of Northwestern University. Chicago’s income level, while lower, is supported by a diversified economy that includes finance, technology, and manufacturing.\n\nHigher income can translate into greater discretionary spending power, but it also coincides with higher housing costs, as seen in the next sections."
+   },
+   {
+    "heading": "Rent Costs and Affordability",
+    "text": "The median gross rent in Evanston is $1,762 per month, $322 (about 22%) more than Chicago’s median rent of $1,440. Despite the higher rent, both cities see rent consuming roughly 22% of the median household income, a standard affordability benchmark.\n\nFor renters, Chicago offers a lower absolute rent bill, but the lower median income means the rent burden feels similar. Those with higher salaries may find Evanston’s rent acceptable, especially if they value proximity to the university and a quieter streetscape."
+   },
+   {
+    "heading": "Home Values and Ownership Rates",
+    "text": "Owner‑occupied homes in Evanston have a median value of $481,200, which is $147,100, or about 44%, higher than Chicago’s median home value of $334,100. Ownership rates also differ: 56% of occupied housing units in Evanston are owner‑occupied versus 46% in Chicago.\n\nHigher home prices in Evanston reflect limited land and strong demand near the lake and university. Chicago’s broader housing stock, including many multi‑family units, keeps median values lower and ownership rates modest. Prospective buyers must weigh the cost of entry against the type of community they desire."
+   },
+   {
+    "heading": "What Each City Is Known For",
+    "text": "Evanston is best known for Northwestern University, its lakefront parks, and a reputation for progressive municipal policies such as the Climate Action Plan adopted in 2008. Its location 12 miles north of the Loop makes it a commuter-friendly suburb with a distinct small‑city feel.\n\nChicago is recognized worldwide for its skyline, cultural institutions, and status as an international hub for finance, commerce, and technology. The city’s historic architecture, from the Chicago School to the Willis Tower, and its extensive public transit system shape a dynamic urban experience."
+   },
+   {
+    "heading": "Who Each City Suits Best",
+    "text": "Evanston appeals to professionals, academics, and families who value higher income, a higher rate of home ownership, and a more intimate community near a major university. Its median age of 38.4 suggests a mature population with many young families.\n\nChicago suits individuals who prioritize lower rent, diverse employment sectors, and the amenities of a large metropolis. The median age of 35.8 points to a slightly younger demographic, and the city’s extensive cultural, dining, and entertainment options cater to a broad range of lifestyles."
+   },
+   {
+    "heading": "Cost‑of‑Living Summary",
+    "text": "While Evanston’s median household income sits at $96,434—about 24 percent higher than Chicago’s $77,902—the city’s housing costs are proportionally steeper. The median gross rent in Evanston is $1,762 per month, roughly 22 percent more than Chicago’s $1,440, and the median value of owner‑occupied homes is $481,200, a gap of $147,100 (about 44 percent) compared with Chicago’s $334,100. Despite these differences, both cities allocate a similar share of income to rent: each median rent figure represents roughly 22 percent of the local median household income, indicating that the rent‑to‑income ratio is virtually identical.\n\nHomeownership also diverges. In Evanston, 56 percent of occupied housing units are owner‑occupied, versus 46 percent in Chicago, reflecting a slightly stronger buying culture in the smaller city. However, the higher price tag on Evanston homes means that prospective buyers must earn more to achieve the same mortgage‑to‑income balance as Chicago renters.\n\nPopulation size amplifies these dynamics. Evanston’s 76,340 residents enjoy a compact, lake‑front environment 12 miles north of the Loop, while Chicago’s 2.7 million‑strong populace offers a far broader range of rental options and neighborhoods. Ultimately, affordability hinges on individual earnings and lifestyle priorities: those who can leverage Evanston’s higher incomes may find the trade‑off of pricier real estate worthwhile for a smaller‑city feel, whereas renters seeking diverse choices and lower absolute costs may prefer Chicago’s larger market."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Evanston or Chicago cheaper to live in?",
+    "a": "Chicago has lower median rent ($1,440 vs $1,762) and lower median home values ($334,100 vs $481,200), making it cheaper on a raw price basis. However, both cities see rent at about 22% of median household income."
+   },
+   {
+    "q": "Which has higher incomes, Evanston or Chicago?",
+    "a": "Evanston’s median household income is $96,434, which is $18,532, or about 24%, higher than Chicago’s median of $77,902."
+   },
+   {
+    "q": "Is rent higher in Evanston or Chicago?",
+    "a": "Yes. The median gross rent in Evanston is $1,762 per month, $322, or about 22%, higher than Chicago’s median rent of $1,440."
+   },
+   {
+    "q": "Which is better for families, Evanston or Chicago?",
+    "a": "Evanston’s higher home‑ownership rate (56% vs 46%) and higher median income make it attractive for families seeking stability and a smaller community. Chicago offers more rental options and broader services for diverse family needs."
+   },
+   {
+    "q": "Is Evanston or Chicago bigger?",
+    "a": "Chicago is vastly larger, with a population of 2,711,226 compared to Evanston’s 76,340. Chicago’s population is about 2,634,886 higher, roughly 3,452% more."
+   }
+  ],
+  "conclusion": "Evanston delivers higher earnings, more home ownership, and a close‑knit feel at a premium price. Chicago provides lower absolute housing costs, a massive cultural scene, and diverse job markets. Choose based on whether you value a smaller, affluent suburb or the expansive opportunities of a world‑class city.",
+  "paragraphs": [
+   "Evanston and Chicago sit side‑by‑side on Lake Michigan, but they differ dramatically in size, income levels, housing costs, and overall vibe. This guide breaks down the key numbers and characteristics so you can decide which community fits your life and budget.",
+   "Evanston’s 2020‑2024 ACS estimate puts its population at 76,340. By contrast, Chicago’s estimate is 2,711,226, making the metropolis roughly 2,634,886 people larger – about 3,452% more residents. Evanston covers just 7.80 square miles, while Chicago spreads across more than 200 square miles, offering a far broader urban landscape. The difference in scale influences everything from traffic patterns to the feel of neighborhoods.\n\nIf you prefer a tight‑knit community where you can recognize many faces, Evanston’s modest size is appealing. Those who thrive on the energy of a major city will find Chicago’s sheer population and geographic breadth more stimulating.",
+   "Evanston’s median household income stands at $96,434, which is $18,532, or about 24%, higher than Chicago’s median of $77,902. Higher earnings in Evanston reflect a concentration of professional jobs and the presence of Northwestern University. Chicago’s income level, while lower, is supported by a diversified economy that includes finance, technology, and manufacturing.\n\nHigher income can translate into greater discretionary spending power, but it also coincides with higher housing costs, as seen in the next sections.",
+   "The median gross rent in Evanston is $1,762 per month, $322 (about 22%) more than Chicago’s median rent of $1,440. Despite the higher rent, both cities see rent consuming roughly 22% of the median household income, a standard affordability benchmark.\n\nFor renters, Chicago offers a lower absolute rent bill, but the lower median income means the rent burden feels similar. Those with higher salaries may find Evanston’s rent acceptable, especially if they value proximity to the university and a quieter streetscape.",
+   "Owner‑occupied homes in Evanston have a median value of $481,200, which is $147,100, or about 44%, higher than Chicago’s median home value of $334,100. Ownership rates also differ: 56% of occupied housing units in Evanston are owner‑occupied versus 46% in Chicago.\n\nHigher home prices in Evanston reflect limited land and strong demand near the lake and university. Chicago’s broader housing stock, including many multi‑family units, keeps median values lower and ownership rates modest. Prospective buyers must weigh the cost of entry against the type of community they desire.",
+   "Evanston is best known for Northwestern University, its lakefront parks, and a reputation for progressive municipal policies such as the Climate Action Plan adopted in 2008. Its location 12 miles north of the Loop makes it a commuter-friendly suburb with a distinct small‑city feel.\n\nChicago is recognized worldwide for its skyline, cultural institutions, and status as an international hub for finance, commerce, and technology. The city’s historic architecture, from the Chicago School to the Willis Tower, and its extensive public transit system shape a dynamic urban experience.",
+   "Evanston appeals to professionals, academics, and families who value higher income, a higher rate of home ownership, and a more intimate community near a major university. Its median age of 38.4 suggests a mature population with many young families.\n\nChicago suits individuals who prioritize lower rent, diverse employment sectors, and the amenities of a large metropolis. The median age of 35.8 points to a slightly younger demographic, and the city’s extensive cultural, dining, and entertainment options cater to a broad range of lifestyles.",
+   "While Evanston’s median household income sits at $96,434—about 24 percent higher than Chicago’s $77,902—the city’s housing costs are proportionally steeper. The median gross rent in Evanston is $1,762 per month, roughly 22 percent more than Chicago’s $1,440, and the median value of owner‑occupied homes is $481,200, a gap of $147,100 (about 44 percent) compared with Chicago’s $334,100. Despite these differences, both cities allocate a similar share of income to rent: each median rent figure represents roughly 22 percent of the local median household income, indicating that the rent‑to‑income ratio is virtually identical.\n\nHomeownership also diverges. In Evanston, 56 percent of occupied housing units are owner‑occupied, versus 46 percent in Chicago, reflecting a slightly stronger buying culture in the smaller city. However, the higher price tag on Evanston homes means that prospective buyers must earn more to achieve the same mortgage‑to‑income balance as Chicago renters.\n\nPopulation size amplifies these dynamics. Evanston’s 76,340 residents enjoy a compact, lake‑front environment 12 miles north of the Loop, while Chicago’s 2.7 million‑strong populace offers a far broader range of rental options and neighborhoods. Ultimately, affordability hinges on individual earnings and lifestyle priorities: those who can leverage Evanston’s higher incomes may find the trade‑off of pricier real estate worthwhile for a smaller‑city feel, whereas renters seeking diverse choices and lower absolute costs may prefer Chicago’s larger market.",
+   "Chicago has lower median rent ($1,440 vs $1,762) and lower median home values ($334,100 vs $481,200), making it cheaper on a raw price basis. However, both cities see rent at about 22% of median household income.",
+   "Evanston’s median household income is $96,434, which is $18,532, or about 24%, higher than Chicago’s median of $77,902.",
+   "Yes. The median gross rent in Evanston is $1,762 per month, $322, or about 22%, higher than Chicago’s median rent of $1,440.",
+   "Evanston’s higher home‑ownership rate (56% vs 46%) and higher median income make it attractive for families seeking stability and a smaller community. Chicago offers more rental options and broader services for diverse family needs.",
+   "Chicago is vastly larger, with a population of 2,711,226 compared to Evanston’s 76,340. Chicago’s population is about 2,634,886 higher, roughly 3,452% more.",
+   "Evanston delivers higher earnings, more home ownership, and a close‑knit feel at a premium price. Chicago provides lower absolute housing costs, a massive cultural scene, and diverse job markets. Choose based on whether you value a smaller, affluent suburb or the expansive opportunities of a world‑class city."
+  ],
+  "sources": [
+   {
+    "title": "U.S. Census Bureau ACS 2020-2024",
+    "url": "https://www.census.gov/programs-surveys/acs"
+   },
+   {
+    "title": "Wikipedia: Evanston, Illinois",
+    "url": "https://en.wikipedia.org/wiki/Evanston%2C_Illinois"
+   },
+   {
+    "title": "Wikivoyage: Evanston",
+    "url": "https://en.wikivoyage.org/wiki/Evanston"
+   },
+   {
+    "title": "Wikipedia: Chicago",
+    "url": "https://en.wikipedia.org/wiki/Chicago"
+   },
+   {
+    "title": "Wikivoyage: Chicago",
+    "url": "https://en.wikivoyage.org/wiki/Chicago"
+   }
+  ],
+  "researched": true,
+  "date": "Dec 16, 2026",
+  "iso": "2026-12-16",
+  "ts": 1797386519.7775404,
+  "image": "/img/evanston-vs-chicago-size-cost-and-lifestyle-comparison.jpg",
+  "img_v": 2
  }
 ]
