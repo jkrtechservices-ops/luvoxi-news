@@ -12860,5 +12860,114 @@
   "ts": 1797544340.209812,
   "image": "/img/population-of-austin-size-age-and-housing-overview.jpg",
   "img_v": 2
+ },
+ {
+  "v": 6,
+  "kind": "guide",
+  "key": "guide:compare:Pasadena, CA|Los Angeles",
+  "slug": "pasadena-vs-los-angeles-which-city-fits-your-life",
+  "city": "Pasadena, CA",
+  "title": "Pasadena vs Los Angeles: Which City Fits Your Life?",
+  "summary": "Compare Pasadena and Los Angeles on size, income, rent, home values, affordability and lifestyle to decide where to move.",
+  "intro": "Pasadena and Los Angeles sit side by side in Southern California, yet they offer very different living experiences. Pasadena is a smaller, affluent enclave with a historic downtown and a Mediterranean climate, while Los Angeles is a sprawling metropolis with a diverse economy and a global cultural footprint. Understanding the numbers—population, income, rent, home values—and what each city is known for can help you choose the place that matches your priorities.",
+  "bullets": [
+   "Pasadena is 2716% smaller than Los Angeles.",
+   "Median household income is about 28% higher in Pasadena.",
+   "Rent is 17% higher in Pasadena, but a slightly lower income share.",
+   "Home values are 19% higher in Pasadena.",
+   "Pasadena suits families and retirees; LA fits career‑driven urbanites."
+  ],
+  "sections": [
+   {
+    "heading": "Population and Physical Size",
+    "text": "Pasadena’s 2020‑2024 ACS estimate puts its population at 136,969. By contrast, Los Angeles houses 3,857,263 people, making it about 3,720,294 residents larger—roughly 2716% more. The city of Pasadena covers 23.1 square miles, almost all land, while Los Angeles spreads across 469 square miles. The sheer scale of Los Angeles means more neighborhoods, longer commutes and a wider range of services, whereas Pasadena feels more compact and walkable."
+   },
+   {
+    "heading": "Income Levels and What They Mean",
+    "text": "Median household income in Pasadena is $105,192 per year, which is $23,253, or about 28%, higher than Los Angeles’s median of $81,939. Higher earnings in Pasadena often reflect a concentration of professional and academic jobs linked to nearby universities and research institutions. Los Angeles, with its larger labor market, includes a broader spectrum of wages across entertainment, tech, manufacturing and service sectors."
+   },
+   {
+    "heading": "Rent Costs and Affordability",
+    "text": "The median gross rent in Pasadena sits at $2,265 per month—about $332 (17 %) higher than Los Angeles’s $1,933. At first glance this makes Pasadena seem less affordable, but the city’s higher median household income of $105,192 (versus $81,939 in L.A.) shifts the balance. When rent is expressed as a share of income, Pasadena residents spend roughly 26 % of their earnings on housing, while Angelenos allocate about 28 %. Both figures remain just under the conventional 30 % affordability threshold, indicating that despite higher sticker prices, Pasadena’s renters are not disproportionately burdened.\n\nHomeownership further illustrates the cost gap. The median value of an owner‑occupied home in Pasadena is $1,093,300, roughly $172,100 (19 %) above Los Angeles’s $921,200. Yet only 43 % of Pasadena’s 136,969 residents live in owner‑occupied units, compared with 36 % of the 3.86 million Angelenos, reflecting a slightly higher propensity to rent in the larger city. For those weighing rent versus purchase, Pasadena’s higher earnings and comparable rent‑to‑income ratio can make the premium feel more manageable, while Los Angeles offers a broader range of lower‑priced rentals but at the cost of a lower median income. Ultimately, the decision hinges on whether you prioritize a higher income ceiling and slightly more spacious homes (Pasadena) or the sheer variety and scale of rental options in a sprawling metropolis (Los Angeles)."
+   },
+   {
+    "heading": "Home Values and Ownership Rates",
+    "text": "Owner‑occupied homes in Pasadena have a median value of $1,093,300, which is $172,100, or about 19%, above Los Angeles’s median of $921,200. About 43% of Pasadena’s occupied housing units are owner‑occupied, compared with 36% in Los Angeles. The higher ownership rate and home price in Pasadena reflect its desirability as a residential enclave, while Los Angeles’s larger rental market supports a more transient population."
+   },
+   {
+    "heading": "What Each City Is Known For",
+    "text": "Pasadena is famous for the annual Rose Bowl football game and the Tournament of Roses Parade each New Year’s Day. Its Old Town district offers boutique shops, restaurants and cultural venues within a walkable 21‑block core. Los Angeles is known worldwide for its entertainment industry, sprawling arts scene, and iconic landmarks such as Hollywood, the beaches and a network of highways that shape daily life. The two cities also differ climatically: Pasadena enjoys a Mediterranean climate with hotter summers and slightly cooler winters than the coastal breezes that temper Los Angeles."
+   },
+   {
+    "heading": "Who Thrives Best in Each City",
+    "text": "Pasadena’s higher incomes, higher home values and strong ownership rate make it attractive to families, retirees and professionals who value a smaller community with historic charm and predictable commutes. The city’s median age of 40.1 suggests a mature population. Los Angeles, with its massive population, younger median age of 37.2 and diverse job market, suits career‑focused individuals, creatives and those who thrive on cultural variety and the energy of a global city, even if they must navigate longer traffic delays."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Pasadena or Los Angeles cheaper to live in?",
+    "a": "Los Angeles has lower median rent ($1,933 vs $2,265) and lower home values ($921,200 vs $1,093,300), but its median income is also lower. Overall cost of living is slightly lower in Los Angeles, though rent takes a marginally higher share of income."
+   },
+   {
+    "q": "Which has higher incomes, Pasadena or Los Angeles?",
+    "a": "Pasadena’s median household income is $105,192, about $23,253—or 28%—higher than Los Angeles’s median of $81,939."
+   },
+   {
+    "q": "Is rent higher in Pasadena or Los Angeles?",
+    "a": "Median rent is higher in Pasadena at $2,265 per month, which is $332 (about 17%) more than Los Angeles’s median rent of $1,933."
+   },
+   {
+    "q": "Which is better for families, Pasadena or Los Angeles?",
+    "a": "Pasadena’s higher home‑ownership rate, larger median homes and family‑oriented amenities like the Rose Bowl make it a strong choice for families, while Los Angeles offers more schooling options and cultural activities but with higher density and traffic."
+   },
+   {
+    "q": "Is Pasadena or Los Angeles bigger?",
+    "a": "Los Angeles is dramatically larger, with a population of 3,857,263 compared to Pasadena’s 136,969, and it covers 469 square miles versus Pasadena’s 23.1 square miles."
+   }
+  ],
+  "conclusion": "Pasadena offers higher incomes, higher home values and a compact, historic feel that suits families and professionals seeking stability. Los Angeles provides a massive job market, cultural diversity and lower absolute housing costs, appealing to those who thrive in a fast‑paced, urban environment. Weigh the numbers and lifestyle cues to decide which city aligns with your priorities.",
+  "paragraphs": [
+   "Pasadena and Los Angeles sit side by side in Southern California, yet they offer very different living experiences. Pasadena is a smaller, affluent enclave with a historic downtown and a Mediterranean climate, while Los Angeles is a sprawling metropolis with a diverse economy and a global cultural footprint. Understanding the numbers—population, income, rent, home values—and what each city is known for can help you choose the place that matches your priorities.",
+   "Pasadena’s 2020‑2024 ACS estimate puts its population at 136,969. By contrast, Los Angeles houses 3,857,263 people, making it about 3,720,294 residents larger—roughly 2716% more. The city of Pasadena covers 23.1 square miles, almost all land, while Los Angeles spreads across 469 square miles. The sheer scale of Los Angeles means more neighborhoods, longer commutes and a wider range of services, whereas Pasadena feels more compact and walkable.",
+   "Median household income in Pasadena is $105,192 per year, which is $23,253, or about 28%, higher than Los Angeles’s median of $81,939. Higher earnings in Pasadena often reflect a concentration of professional and academic jobs linked to nearby universities and research institutions. Los Angeles, with its larger labor market, includes a broader spectrum of wages across entertainment, tech, manufacturing and service sectors.",
+   "The median gross rent in Pasadena sits at $2,265 per month—about $332 (17 %) higher than Los Angeles’s $1,933. At first glance this makes Pasadena seem less affordable, but the city’s higher median household income of $105,192 (versus $81,939 in L.A.) shifts the balance. When rent is expressed as a share of income, Pasadena residents spend roughly 26 % of their earnings on housing, while Angelenos allocate about 28 %. Both figures remain just under the conventional 30 % affordability threshold, indicating that despite higher sticker prices, Pasadena’s renters are not disproportionately burdened.\n\nHomeownership further illustrates the cost gap. The median value of an owner‑occupied home in Pasadena is $1,093,300, roughly $172,100 (19 %) above Los Angeles’s $921,200. Yet only 43 % of Pasadena’s 136,969 residents live in owner‑occupied units, compared with 36 % of the 3.86 million Angelenos, reflecting a slightly higher propensity to rent in the larger city. For those weighing rent versus purchase, Pasadena’s higher earnings and comparable rent‑to‑income ratio can make the premium feel more manageable, while Los Angeles offers a broader range of lower‑priced rentals but at the cost of a lower median income. Ultimately, the decision hinges on whether you prioritize a higher income ceiling and slightly more spacious homes (Pasadena) or the sheer variety and scale of rental options in a sprawling metropolis (Los Angeles).",
+   "Owner‑occupied homes in Pasadena have a median value of $1,093,300, which is $172,100, or about 19%, above Los Angeles’s median of $921,200. About 43% of Pasadena’s occupied housing units are owner‑occupied, compared with 36% in Los Angeles. The higher ownership rate and home price in Pasadena reflect its desirability as a residential enclave, while Los Angeles’s larger rental market supports a more transient population.",
+   "Pasadena is famous for the annual Rose Bowl football game and the Tournament of Roses Parade each New Year’s Day. Its Old Town district offers boutique shops, restaurants and cultural venues within a walkable 21‑block core. Los Angeles is known worldwide for its entertainment industry, sprawling arts scene, and iconic landmarks such as Hollywood, the beaches and a network of highways that shape daily life. The two cities also differ climatically: Pasadena enjoys a Mediterranean climate with hotter summers and slightly cooler winters than the coastal breezes that temper Los Angeles.",
+   "Pasadena’s higher incomes, higher home values and strong ownership rate make it attractive to families, retirees and professionals who value a smaller community with historic charm and predictable commutes. The city’s median age of 40.1 suggests a mature population. Los Angeles, with its massive population, younger median age of 37.2 and diverse job market, suits career‑focused individuals, creatives and those who thrive on cultural variety and the energy of a global city, even if they must navigate longer traffic delays.",
+   "Los Angeles has lower median rent ($1,933 vs $2,265) and lower home values ($921,200 vs $1,093,300), but its median income is also lower. Overall cost of living is slightly lower in Los Angeles, though rent takes a marginally higher share of income.",
+   "Pasadena’s median household income is $105,192, about $23,253—or 28%—higher than Los Angeles’s median of $81,939.",
+   "Median rent is higher in Pasadena at $2,265 per month, which is $332 (about 17%) more than Los Angeles’s median rent of $1,933.",
+   "Pasadena’s higher home‑ownership rate, larger median homes and family‑oriented amenities like the Rose Bowl make it a strong choice for families, while Los Angeles offers more schooling options and cultural activities but with higher density and traffic.",
+   "Los Angeles is dramatically larger, with a population of 3,857,263 compared to Pasadena’s 136,969, and it covers 469 square miles versus Pasadena’s 23.1 square miles.",
+   "Pasadena offers higher incomes, higher home values and a compact, historic feel that suits families and professionals seeking stability. Los Angeles provides a massive job market, cultural diversity and lower absolute housing costs, appealing to those who thrive in a fast‑paced, urban environment. Weigh the numbers and lifestyle cues to decide which city aligns with your priorities."
+  ],
+  "sources": [
+   {
+    "title": "U.S. Census Bureau ACS 2020-2024",
+    "url": "https://www.census.gov/programs-surveys/acs"
+   },
+   {
+    "title": "Wikipedia: Pasadena, California",
+    "url": "https://en.wikipedia.org/wiki/Pasadena%2C_California"
+   },
+   {
+    "title": "Wikivoyage: Pasadena",
+    "url": "https://en.wikivoyage.org/wiki/Pasadena"
+   },
+   {
+    "title": "Wikipedia: Los Angeles",
+    "url": "https://en.wikipedia.org/wiki/Los_Angeles"
+   },
+   {
+    "title": "Wikivoyage: Los Angeles",
+    "url": "https://en.wikivoyage.org/wiki/Los_Angeles"
+   }
+  ],
+  "researched": true,
+  "date": "Dec 18, 2026",
+  "iso": "2026-12-18",
+  "ts": 1797567455.6649861,
+  "image": "/img/pasadena-vs-los-angeles-which-city-fits-your-life.jpg",
+  "img_v": 2
  }
 ]
